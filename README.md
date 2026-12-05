@@ -1,6 +1,6 @@
 ## Christopher Boone
 
-<img align="right" src="assets/images/bopca-logo-big-light.svg" width="260">
+<img align="right" src="assets/images/bopca-logo-big-light.svg" width="260" alt="Illustration of a bearded face framed by branches">
 
 Hands-on generalist. ↝ [cboone.github.io](https://cboone.github.io)<br>
 
@@ -15,7 +15,6 @@ Hands-on generalist. ↝ [cboone.github.io](https://cboone.github.io)<br>
 [cboone/serum-2](https://github.com/cboone/serum-2) ↝ Command-line tools for Serum 2 presets, curves and wavetables<br>
 [cboone/cboone.github.io](https://github.com/cboone/cboone.github.io) ↝ My personal site<br>
 [cboone/cboone-alpine-plugins](https://github.com/cboone/cboone-alpine-plugins) ↝ Custom Alpine.js plugins and magic properties<br>
-[cboone/diurnal-terminal](https://github.com/cboone/diurnal-terminal) ↝ Automatically switch macOS Terminal theme at sunrise and sunset<br>
 [cboone/zhang-yeung-inequality](https://github.com/cboone/zhang-yeung-inequality) ↝ Lean formalization of the Zhang Yeung inequality<br>
 [cboone/tmux-binding-help](https://github.com/cboone/tmux-binding-help) ↝ Better binding help for tmux<br>
 [cboone/passphrase-arcana](https://github.com/cboone/passphrase-arcana) ↝ Passphrase wordlist with unusual, medium-length, easily typeable English words<br>
@@ -23,12 +22,9 @@ Hands-on generalist. ↝ [cboone.github.io](https://cboone.github.io)<br>
 [cboone/cboone-tailwind-plugins](https://github.com/cboone/cboone-tailwind-plugins) ↝ Custom Tailwind CSS plugins and theme extensions<br>
 [cboone/tmux-default-bindings](https://github.com/cboone/tmux-default-bindings) ↝ tmux defaults<br>
 
-
 [And so on.](https://github.com/cboone?tab=repositories)
 
 ### Other Contributions
-
-
 
 ### Et cetera
 
