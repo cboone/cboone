@@ -1,24 +1,26 @@
 ## Christopher Boone
 
-<img align="right" src="assets/images/bopca-logo-big-light.svg" width="260">
+<img align="right" src="assets/images/bopca-logo-big-light.svg" width="260" alt="Illustration of a bearded face framed by branches">
 
 Hands-on generalist. ↝ [cboone.github.io](https://cboone.github.io)<br>
 
 ### Projects
-
-{{ range recentContributions 25 }}
-{{- if and (eq .Repo.Owner "cboone") (ne .Repo.Name "diurnal-terminal") (ne (printf "%.9s" .Repo.Name) "homebrew-") .Repo.Description -}}
-[{{ .Repo.Owner }}/{{ .Repo.Name }}]({{ .Repo.URL }}) ↝ {{ .Repo.Description }}<br>
+{{- $separator := "\n\n" -}}
+{{ range recentContributions 25 -}}
+{{ if and (eq .Repo.Owner "cboone") (ne .Repo.Name "diurnal-terminal") (ne (printf "%.9s" .Repo.Name) "homebrew-") .Repo.Description -}}
+{{ $separator }}[{{ .Repo.Owner }}/{{ .Repo.Name }}]({{ .Repo.URL }}) ↝ {{ .Repo.Description }}<br>
+{{- $separator = "\n" -}}
 {{ end -}}
 {{ end }}
 
 [And so on.](https://github.com/cboone?tab=repositories)
 
 ### Other Contributions
-
-{{ range recentContributions 25 }}
-{{- if and (not (eq .Repo.Owner "cboone")) (ne (printf "%.9s" .Repo.Name) "homebrew-") .Repo.Description -}}
-[{{ .Repo.Owner }}/{{ .Repo.Name }}]({{ .Repo.URL }}) ↝ {{ .Repo.Description }}<br>
+{{- $separator = "\n\n" -}}
+{{ range recentContributions 25 -}}
+{{ if and (not (eq .Repo.Owner "cboone")) (ne (printf "%.9s" .Repo.Name) "homebrew-") .Repo.Description -}}
+{{ $separator }}[{{ .Repo.Owner }}/{{ .Repo.Name }}]({{ .Repo.URL }}) ↝ {{ .Repo.Description }}<br>
+{{- $separator = "\n" -}}
 {{ end -}}
 {{ end }}
 

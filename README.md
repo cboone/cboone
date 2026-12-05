@@ -1,6 +1,6 @@
 ## Christopher Boone
 
-<img align="right" src="assets/images/bopca-logo-big-light.svg" width="260">
+<img align="right" src="assets/images/bopca-logo-big-light.svg" width="260" alt="Illustration of a bearded face framed by branches">
 
 Hands-on generalist. ↝ [cboone.github.io](https://cboone.github.io)<br>
 
@@ -22,12 +22,9 @@ Hands-on generalist. ↝ [cboone.github.io](https://cboone.github.io)<br>
 [cboone/cboone-tailwind-plugins](https://github.com/cboone/cboone-tailwind-plugins) ↝ Custom Tailwind CSS plugins and theme extensions<br>
 [cboone/tmux-default-bindings](https://github.com/cboone/tmux-default-bindings) ↝ tmux defaults<br>
 
-
 [And so on.](https://github.com/cboone?tab=repositories)
 
 ### Other Contributions
-
-
 
 ### Et cetera
 
